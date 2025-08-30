@@ -7,6 +7,7 @@ const Home = () => {
     { id: 3, name: "Balaji", skill: "React", salary: 70000 },
     { id: 4, name: "Harish", skill: "React", salary: 70000 },
     { id: 5, name: "jahnavi", skill: "FullStack", salary: 90000 },
+    { id: 6, name: "jahnavi2", skill: "FullStack", salary: 90000 },
   ];
 
   let updatedArr = data.filter((item) => {
